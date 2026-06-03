@@ -1,0 +1,12 @@
+<Book>
+<c>
+    <author>John Doe</author>
+    <title>C++</title>
+    <price>100</price>
+</c>
+<c>
+    <author>Mat Graham</author>
+    <title>Docker</title>
+    <price>55</price>
+</c>
+</Book>
