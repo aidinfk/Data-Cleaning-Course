@@ -1,11 +1,11 @@
-# 🧹 Data Cleaning & Preparation with Python – A Comprehensive Course
+# 🧹 Data Cleaning & Preparation with Python: A Comprehensive Course
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Status](https://img.shields.io/badge/status-%20complete-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Notebooks](https://img.shields.io/badge/Notebooks-Jupyter-orange)
 
-**A hands-on, project-driven course covering the entire data-cleaning pipeline – from importing messy raw data to exporting pristine, analysis-ready datasets using Python's most powerful libraries.**
+**A hands-on, project-driven course covering the entire data-cleaning pipeline, from importing messy raw data to exporting pristine, analysis-ready datasets using Python's most powerful libraries.**
 
 ---
 
