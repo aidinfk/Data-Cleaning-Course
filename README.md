@@ -56,7 +56,7 @@ Each section contains:
    ```
    ---
 
-   ** Who Is This For? **
+   Who Is This For?
 
    - Graduate students and researchers who need analysis-ready datasets.
 
