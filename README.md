@@ -53,13 +53,15 @@ Each section contains:
 2. **Launch the notebooks**
    ```bash
    jupyter notebook
-   or
+
+or
+   
    ```bash
    python -m notebook
 
    ---
 
-   Who Is This For?
+   ** Who Is This For? **
 
    - Graduate students and researchers who need analysis-ready datasets.
 
