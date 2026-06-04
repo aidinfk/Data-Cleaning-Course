@@ -52,12 +52,7 @@ Each section contains:
    
 2. **Launch the notebooks**
    ```bash
-   jupyter notebook
-
-or
-   
-   ```bash
-   python -m notebook
+   jupyter notebook or python -m notebook
 
    ---
 
