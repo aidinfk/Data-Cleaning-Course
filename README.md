@@ -1,7 +1,7 @@
 # 🧹 Data Cleaning & Preparation with Python – A Comprehensive Course
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![Status](https://img.shields.io/badge/status-in%20progress-brightgreen)
+![Status](https://img.shields.io/badge/status-%20complete-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Notebooks](https://img.shields.io/badge/Notebooks-Jupyter-orange)
 
@@ -51,8 +51,10 @@ Each section contains:
 
    
 2. **Launch the notebooks**
+   ```bash
    jupyter notebook
    or
+   ```bash
    python -m notebook
 
    ---
